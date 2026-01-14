@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生活管理カレンダー</title>
+
+    <!-- FullCalendar 読み込み -->
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <h1>生活管理カレンダー</h1>
+
+  <div class="container">
+    <div id="calendar" class="calendar"></div>
+
+    <div class="todo-area">
+      <h2>ToDoリスト</h2>
+      <input id="todo-input" type="text" placeholder="予定を入力">
+      <button id="add-btn">追加</button>
+      <ul id="todo-list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+
+</html>
